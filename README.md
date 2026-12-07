@@ -38,7 +38,6 @@
   <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,mysql,tailwind,prisma,firebase,supabase,postman,vercel,git" height="40" alt="Tech Stack" />
 </div>
 
-### 📊 **GitHub Stats**
 <div align="center">
   <!-- <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Sudhanshu-Bharti&show_icons=true&theme=radical" height="165" alt="Stats Graph"/> -->
   <!-- <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Sudhanshu-Bharti&layout=compact&theme=radical" height="165" alt="Languages Graph"/> -->
